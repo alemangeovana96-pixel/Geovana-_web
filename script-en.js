@@ -215,3 +215,6 @@ document.addEventListener('DOMContentLoaded', function () {
     });
   });
 });
+
+/* Wrapped 2026 */
+(function () { var s = document.createElement("script"); s.src = "/wrapped.js"; document.body.appendChild(s); })();
