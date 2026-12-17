@@ -1,6 +1,5 @@
 /* Wrapped 2026: se abre solo en la primera visita al inicio y luego queda como colilla al borde.
-   Para que deje de abrirse solo, cambia la fecha de HASTA. Para quitar todo, borra la última línea de script.js y script-en.js.
-   Aquí también se cambia el avatar del botón de WhatsApp: si quitas este archivo, vuelve assets/wa-avatar.png. */
+   Para que deje de abrirse solo, cambia la fecha de HASTA. Para quitar todo, borra la última línea de script.js y script-en.js. */
 (function () {
   var HASTA = new Date(2027, 0, 31, 23, 59), LLAVE = 'wrapped2026';
   var en = document.documentElement.lang === 'en';
@@ -18,7 +17,6 @@
     '.wr.on{opacity:1;transform:none;border-radius:0}.wr iframe{position:absolute;inset:0;width:100%;height:100%;border:0}' +
     '.wr-x{position:absolute;z-index:1;top:calc(20px + env(safe-area-inset-top));right:14px;display:flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:99px;background:#1C1456;box-shadow:0 4px 16px rgba(18,12,58,.35)}.wr-x:hover{background:#2E1C86}' +
     '.wr-x svg{width:13px;height:13px;stroke:#fff;stroke-width:2.6;stroke-linecap:round}.wr-tab:focus-visible,.wr-x:focus-visible{outline:3px solid #B79BFF;outline-offset:2px}' +
-    '.wa-avatar-btn{background:#E4DAFF}.wa-avatar-btn img{content:url(/2026/av/8.webp);width:168%;height:auto;max-width:none;position:absolute;left:50%;top:5%;transform:translateX(-50%);border:0;border-radius:0}.wa-avatar-btn::after{content:"";position:absolute;inset:0;border:3px solid #fff;border-radius:50%}' +
     '@media(max-width:700px){.wr-tab{padding:12px 5px;gap:7px;font-size:12px;border-radius:10px 0 0 10px}.wr-tab img{width:13px}}' +
     '@media(prefers-reduced-motion:reduce){.wr,.wr-tab{transition:opacity .2s;transform:none}.wr-tab{transform:translate(0,-50%);opacity:0}.wr-tab.on{opacity:1}}@media print{.wr-tab{display:none}}';
   document.head.appendChild(css);
