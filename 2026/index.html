@@ -21,7 +21,7 @@ button,.go{font:600 17px/1.2 Poppins,Arial,sans-serif;cursor:pointer;border:0;co
 .e:not(.on):not(.prev) *{animation:none!important}
 .e.prev *{animation-play-state:paused!important}
 svg.of{position:absolute;inset:0;width:100%;height:100%;display:block}
-.box{position:absolute;inset:0;display:flex;flex-direction:column;padding:max(64px,11.5vh) max(5vw,20px) max(112px,16.5vh);max-width:1240px;margin:auto}
+.box{position:absolute;inset:0;display:flex;flex-direction:column;padding:max(64px,11.5vh) max(5vw,20px) max(112px,16.5vh);max-width:max(1240px,78vw);margin:auto}
 @keyframes sube{from{opacity:0;transform:translateY(50px)}}@keyframes pop{from{opacity:0;transform:scale(.5)}}@keyframes crece{from{transform:scaleY(0)}}@keyframes ancho{from{transform:scaleX(0)}}@keyframes entra{from{transform:translateX(100%)}}@keyframes abre{from{clip-path:circle(0 at 50% 60%)}to{clip-path:circle(150% at 50% 60%)}}@keyframes flota{to{transform:translateY(-8px)}}
 .s{animation:sube .7s var(--e) both;animation-delay:calc(var(--i,0)*.1s + .35s)}
 .avt{position:relative;aspect-ratio:620/610}.avt img{position:absolute;inset:0;width:100%;height:100%;opacity:0}.avt img.v{opacity:1}
@@ -44,7 +44,7 @@ svg.of{position:absolute;inset:0;width:100%;height:100%;display:block}
 .bar{position:absolute;inset:0 0 auto;height:38px;background:var(--n);display:flex;align-items:center;justify-content:space-between;padding:0 16px;font-size:14px;font-weight:600}.bar img{height:24px}
 .tit{display:flex;align-items:flex-end;gap:clamp(18px,3vw,30px)}.tit .num{flex:none}.tit .num{font-size:clamp(96px,min(27vw,21vh),210px)}.tit h2{font-size:clamp(28px,min(7.2vw,7vh),62px);padding-bottom:4px}
 #pr{list-style:none;padding:0;margin:auto 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(8px,1.4vmin,16px)}
-#pr li{background:var(--w);color:var(--ink);border-radius:20px;padding:10px 8px 11px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:6px;font-size:clamp(13px,1.9vmin,17px);line-height:1.2;font-weight:600;position:relative;animation:pop .5s var(--r) both;animation-delay:calc(var(--i)*.3s + 1s)}
+#pr li{background:var(--w);color:var(--ink);border-radius:20px;padding:10px 8px 11px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:6px;font-size:clamp(13px,1.9vmin,21px);line-height:1.2;font-weight:600;position:relative;animation:pop .5s var(--r) both;animation-delay:calc(var(--i)*.3s + 1s)}
 #pr svg{height:clamp(44px,8.2vh,84px);width:auto}#pr li::after{content:"";position:absolute;right:8px;top:8px;width:20px;height:20px;border-radius:50%;background:var(--v) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='m5.5 10.5 3 3 6-7' fill='none' stroke='%23fff' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");animation:pop .4s var(--r) both;animation-delay:calc(var(--i)*.3s + 1.35s)}
 #pr li span{flex:1;display:grid;place-items:center}
 html:not(.rec) #e2 .box{padding-top:76px;padding-bottom:104px}
@@ -111,7 +111,7 @@ const fmt=n=>Math.round(n).toLocaleString('en-US');
 const ci=(()=>{let s='',x=300,r=7;const R=()=>(r=(r*73+41)%997)/997;while(x<1310){const w=56+R()*60,h=110+R()*250;s+=`<rect class="ed" x="${x}" y="${1190-h}" width="${w}" height="${h}"/>`;for(let y=1206-h;y<1130;y+=34)for(let a=x+12;a<x+w-18;a+=26)if(R()>.45)s+=`<rect class="lz" x="${a}" y="${y}" width="11" height="15"/>`;x+=w+7}return s})();
 const lib=(x,y,n)=>{let s='',c=['#7B3FF2','#E4DAFF','#B79BFF','#4A1CB8','#FBFAFF'];for(let i=0;i<n;i++)s+=`<rect x="${x+i*25}" y="${y-92-(i*37%34)}" width="21" height="${92+(i*37%34)}" rx="3" fill="${c[(i*3+n)%5]}"/>`;return s};
 const OF=`<defs><linearGradient id="UIDc" x2="0" y2="1"><stop class="c1" offset="0"/><stop class="c2" offset="1"/></linearGradient><clipPath id="UIDv"><rect x="290" y="540" width="1020" height="650" rx="26"/></clipPath><linearGradient id="UIDl" x2="0" y2="1"><stop offset="0" stop-color="#B2AEB9"/><stop offset="1" stop-color="#928D9B"/></linearGradient></defs>
-<g class="cam"><rect class="pa" x="-200" y="-200" width="2000" height="2000"/>
+<g class="cam"><rect class="pa" x="-1200" y="-200" width="4000" height="2000"/>
 <g class="gu"><image href="g-blanco.png" x="716" y="130" width="168" height="310"/></g>
 <rect x="266" y="516" width="1068" height="698" rx="40" class="ma"/><g clip-path="url(#UIDv)"><rect x="290" y="540" width="1020" height="650" fill="url(#UIDc)"/><g class="es" fill="#fff"><circle cx="390" cy="610" r="4"/><circle cx="520" cy="690" r="3"/><circle cx="690" cy="600" r="4"/><circle cx="905" cy="650" r="3"/><circle cx="1080" cy="600" r="4"/><circle cx="1210" cy="700" r="4"/><circle cx="1160" cy="800" r="3"/><circle cx="430" cy="810" r="3"/></g><g class="so"><circle r="150" fill="#fff" opacity=".22"/><circle r="104" fill="#fff" opacity=".3"/><circle r="66" class="sn"/></g>${ci}</g>
 <path class="mu" d="M628 540v650M972 540v650" fill="none" stroke-width="16"/>
@@ -119,7 +119,7 @@ const OF=`<defs><linearGradient id="UIDc" x2="0" y2="1"><stop class="c1" offset=
 <g class="mb"><rect x="20" y="860" width="220" height="16" rx="6" fill="#4A33A8"/><rect x="20" y="1080" width="220" height="16" rx="6" fill="#4A33A8"/>${lib(34,860,8)}${lib(34,1080,5)}<circle cx="202" cy="1042" r="36" fill="#7B3FF2"/><circle cx="202" cy="1042" r="15" fill="#1C1456"/>
 <rect x="1362" y="740" width="208" height="270" rx="16" fill="#FBFAFF"/><circle cx="1436" cy="850" r="58" fill="#7B3FF2"/><circle cx="1496" cy="900" r="58" fill="#B79BFF" opacity=".85"/><path d="M1392 978h110" stroke="#1C1456" stroke-width="10" stroke-linecap="round"/><rect x="1372" y="1120" width="196" height="16" rx="6" fill="#4A33A8"/>${lib(1392,1120,6)}</g>
 <g class="lc"><path d="M1180 60v150" stroke="#120C3A" stroke-width="8"/><path d="M1100 290q0-84 80-84t80 84z" fill="#7B3FF2"/><path class="hz" d="M1100 290 900 1300h560L1260 290z" fill="#F0E6FF"/></g>
-<rect x="-200" y="1330" width="2000" height="500" fill="#5A35C8"/><rect x="-200" y="1330" width="2000" height="26" fill="#8A62EE"/>
+<rect x="-1200" y="1330" width="4000" height="500" fill="#5A35C8"/><rect x="-1200" y="1330" width="4000" height="26" fill="#8A62EE"/>
 <ellipse cx="800" cy="1372" rx="330" ry="20" fill="#3B2296" opacity=".55"/>
 <g class="av">${[...Array(16)].map((_,i)=>`<image class="f${i}" href="av/${i}.webp" x="480" y="730" width="640" height="630" opacity="0"/>`).join('')}</g>
 <g><path d="M1190 1356q-60-130-104-150 74-14 110 62-4-110 40-156 40 70 8 160 48-70 110-52-60 30-92 136z" fill="#B79BFF"/><path d="M1238 1352q-12-100 6-180" stroke="#7B3FF2" stroke-width="6" fill="none"/><path d="M1152 1316h144l-18 104h-108z" fill="#FBFAFF"/><path d="M1152 1316h144l-4 24h-136z" fill="#E4DAFF"/></g>
@@ -127,7 +127,7 @@ const OF=`<defs><linearGradient id="UIDc" x2="0" y2="1"><stop class="c1" offset=
 
 <g class="nb"><image class="n8" href="av/8n.webp" x="480" y="730" width="640" height="630" opacity="0"/><image class="n13" href="av/13n.webp" x="480" y="730" width="640" height="630" opacity="0"/><image class="n14" href="av/14n.webp" x="480" y="730" width="640" height="630" opacity="0"/><image class="n15" href="av/15n.webp" x="480" y="730" width="640" height="630" opacity="0"/></g>
 <g class="ld"><ellipse class="sb" cx="800" cy="1352" rx="240" ry="22" fill="#2A1780" opacity=".5"/><path class="bc" fill="#7D7889"/><path class="bt" fill="#C9C5D1"/><path class="kb" fill="#4B4560"/><path class="kl" stroke="#8F89A3" stroke-width="3" fill="none"/><path class="tp" fill="#ADA8B8"/><path class="lt" fill="#E3E0E9"/><path class="lb" stroke-width="10" stroke-linejoin="round"/><path class="pn"/><image class="gl" width="46" height="78" x="-23" y="-39"/></g>
-<g class="mn"><image class="m14" href="av/14m.webp" x="480" y="730" width="640" height="630" opacity="0"/><image class="m15" href="av/15m.webp" x="480" y="730" width="640" height="630" opacity="0"/></g><rect class="no" x="-200" y="-200" width="2000" height="2000" fill="#0C0730"/><g class="br"><circle cx="800" cy="1270" r="330" fill="#B79BFF" opacity=".1"/><circle cx="800" cy="1250" r="210" fill="#B79BFF" opacity=".12"/></g></g>`;
+<g class="mn"><image class="m14" href="av/14m.webp" x="480" y="730" width="640" height="630" opacity="0"/><image class="m15" href="av/15m.webp" x="480" y="730" width="640" height="630" opacity="0"/></g><rect class="no" x="-1200" y="-200" width="4000" height="2000" fill="#0C0730"/><g class="br"><circle cx="800" cy="1270" r="330" fill="#B79BFF" opacity=".1"/><circle cx="800" cy="1250" r="210" fill="#B79BFF" opacity=".12"/></g></g>`;
 $$('svg.of').forEach((s,i)=>s.innerHTML=OF.replaceAll('UID','u'+i));
 const cache=new Map();const q=(s,c)=>{let m=cache.get(s);if(!m)cache.set(s,m={});return m[c]??=[...s.querySelectorAll(c)]};
 const A=(s,c,o)=>q(s,c).forEach(e=>{for(const k in o)e.setAttribute(k,o[k])});
@@ -157,7 +157,8 @@ function oficina(s,{d=1,noche=0,lam=0,f=8,lid=0,zoom=0,on=0,t=0,solx=640,soly}){
  [14,15].forEach(k=>A(s,'.m'+k,{opacity:f===k?1:0}));laptop(s,lid,on);if(lid)A(s,'.gl',{opacity:(lid<.5?1:on)*(1-P(zoom,.45,.75))});
  const z=1+(zoom**3)*30,cy=1219;A(s,'.cam',{transform:zoom?`translate(800 ${L(cy,vis(),io(cl(zoom*1.5)))}) scale(${z}) translate(-800 ${-cy})`:''});
 }
-const vis=()=>{const a=innerWidth/innerHeight;return a>=1?1600-800/a:800};
+const alto=()=>{const a=innerWidth/innerHeight;return a>=1?Math.max(960,1600/a):1600},vis=()=>1600-alto()/2;
+const encuadre=()=>{const a=innerWidth/innerHeight,h=alto(),w=a>=1?h*a:1600;$$('svg.of').forEach(s=>s.setAttribute('viewBox',`${800-w/2} ${1600-h} ${w} ${h}`))};encuadre();addEventListener('resize',encuadre);
 const cuadro=(pasos,t,x=.14)=>pasos[Math.min(pasos.length-1,Math.max(0,Math.floor(t/x)))];
 const SALU=[5,7,8,9,10,11,12,11,10,11,12,11,10,11,12,11,10,9,8];
 const saluda=t=>t<0?[0,1,2,1][Math.floor(Math.abs(t)/.28)%4]:t<SALU.length*.15?cuadro(SALU,t,.15):((u=>u<SALU.length*.15-.45?cuadro(SALU.slice(3),u,.15):8)((t-SALU.length*.15)%5-2.4>0?(t-SALU.length*.15)%5-2.4:99));
